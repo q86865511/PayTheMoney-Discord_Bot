@@ -8,6 +8,13 @@
 
 > 本 repo 為 fork 自 [grant1004/PayTheMoney-Discord_Bot](https://github.com/grant1004/PayTheMoney-Discord_Bot) 的衍生版本。
 
+### 關於這個 fork 與我的貢獻
+
+- **核心機器人功能**(斜線指令表單、按鈕標記、記帳流程、`index.js` / 指令邏輯)源自上游 grant1004 的原始專案。
+- **我(@q86865511)在此 fork 的貢獻**,以 commit 歷史為準:
+  - 重寫並整理整份 README(問題背景 / 方法與技術 / Gateway Intents / 結果 / build 與執行 / 已知限制),補上可信的工程說明。
+- 由於本專案的核心程式來自上游,**不作為個人代表作主打**;授權沿用上游的 **ISC**(未更改)。完整改動請見本 fork 的 commit 歷史。
+
 ---
 
 ## 問題(這個程式做什麼)
